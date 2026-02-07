@@ -96,7 +96,12 @@
     </div>
 </footer>
 
-
+<div id="cookie-popup" style="position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+    background:#333; color:#fff; padding:15px 20px; border-radius:8px; z-index:1000; display:flex; gap:10px; align-items:center;">
+    <span>Welcome! We use cookies.</span>
+    <button onclick="acceptCookies()" style="padding:5px 10px;">Accept</button>
+    <button onclick="rejectCookies()" style="padding:5px 10px;">Reject</button>
+</div>
     <script src="script.js"></script>
 </body>
 </html>
